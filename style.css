@@ -1,0 +1,133 @@
+/* --- Base Styling --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+    background-color: #f0f4f8; /* Light Mode Background */
+    color: #333; /* Light Mode Text Color */
+}
+
+/* ID and Header Styling */
+#page { min-height: 100vh; }
+.site-header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Main Content and Margin/Padding Example */
+.main-content {
+    padding: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Class Example */
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    text-align: center;
+}
+
+.full-width-card {
+    width: 90%; /* For the greeting */
+    text-align: left;
+}
+
+/* Interactive Elements */
+.interactive-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.interactive-image:hover { /* Hover Effect Example */
+    transform: scale(1.03);
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+    margin-top: 15px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1e7e34;
+}
+
+/* Form Styling */
+#signupForm div {
+    margin-bottom: 15px;
+    text-align: left;
+}
+#signupForm label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+#signupForm input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.message {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 1.2em; 
+}
+.error-border {
+    border: 2px solid red !important;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ccc;
+    color: #333;
+    margin-top: 30px;
+}
+
+/* --- Dark Mode Styles (.dark class) --- */
+.dark {
+    background-color: #1a1a2e;
+    color: #e6e6e6;
+}
+
+.dark .site-header {
+    background-color: #0f3460;
+}
+
+.dark .card {
+    background-color: #2c394b;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.dark #signupForm input {
+    background-color: #3e4c60;
+    color: #e6e6e6;
+    border-color: #4f607a;
+}
+
+.dark footer {
+    background-color: #0f3460;
+    color: #e6e6e6;
+}
